@@ -1,0 +1,9 @@
+flask
+flask_security_too
+flask_sqlalchemy
+flask_restful
+flask-cors
+redis
+celery
+celery-beat
+flower

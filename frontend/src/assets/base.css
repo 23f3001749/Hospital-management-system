@@ -1,0 +1,11 @@
+/* Minimal base - Bootstrap handles most styling */
+:root {
+  --color-background: #ffffff;
+  --color-text: #1e293b;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--color-text);
+  background: var(--color-background);
+}
